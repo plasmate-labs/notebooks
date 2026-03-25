@@ -1,0 +1,5 @@
+plasmate
+tiktoken
+pandas
+matplotlib
+jupyter
